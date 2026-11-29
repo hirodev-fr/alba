@@ -8,7 +8,7 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@orpc/server": "1.16.4"
+    "@orpc/server": "1.16.6"
   },
   "devDependencies": {
     "@alba/config": "workspace:*"
